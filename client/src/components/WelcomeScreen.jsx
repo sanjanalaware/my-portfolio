@@ -226,7 +226,6 @@ const WelcomeScreen = ({ onWelcomeComplete }) => {
                   className="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg font-mono flex justify-center items-center"
                   style={{ color: currentColors.link }}
                 >
-                  {typedText}
                   {phase >= 2 && (
                     <motion.span
                       className="ml-0.5 h-4 sm:h-5 md:h-6 w-0.5 sm:w-1 inline-block"
