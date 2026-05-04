@@ -22,10 +22,9 @@ export const Home = () => {
         <HeroSection />
         <AboutSection />
         <SkillsSection />
-        <ProjectsSection />
+        {/* <ProjectsSection /> */}
         <TestimonialSection />
         <ContactSection />
-        
       </main>
 
       {/* Footer */}
